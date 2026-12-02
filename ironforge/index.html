@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>IRONFORGE | Strength & Conditioning</title>
+<meta name="description" content="Scroll-driven gym website template by ITPrior Innovations.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;500;600&family=Noto+Sans+Telugu:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="nav" id="nav">
+  <a class="brand" href="#top"><svg viewBox="0 0 32 32" width="26" height="26" aria-hidden="true"><path d="M3 12h3v8H3zM7 9h3v14H7zM22 9h3v14h-3zM26 12h3v8h-3zM10 15h12v2H10z" fill="currentColor"/></svg><span data-cfg="name"></span></a>
+  <nav class="links"><a href="#programs" data-i="nav_programs"></a><a href="#numbers" data-i="nav_numbers"></a><a href="#visit" data-i="nav_visit"></a></nav>
+  <div class="right"><button class="lang" id="lang" aria-label="Language"><b data-l="en">EN</b><i>/</i><b data-l="te">తె</b></button><a class="cta sm" href="#join" data-i="join"></a></div>
+</header>
+
+<main id="top">
+<section class="hero" id="hero">
+  <div class="stick">
+    <video id="vid" muted playsinline preload="auto" poster="media/poster-d.jpg"></video>
+    <div class="shade"></div>
+    <div class="chapters" id="chapters"></div>
+    <div class="hud"><div class="bar"><i id="bar"></i></div><span id="count">01</span><span class="of">/ 08</span></div>
+    <div class="hint" id="hint"><span data-i="scroll"></span><svg width="14" height="22" viewBox="0 0 14 22" aria-hidden="true"><rect x="1" y="1" width="12" height="20" rx="6" fill="none" stroke="currentColor" stroke-width="1.5"/><circle class="dot" cx="7" cy="7" r="2" fill="currentColor"/></svg></div>
+  </div>
+</section>
+
+<section class="marq" aria-hidden="true"><div class="track"><span>STRENGTH</span><span>CONDITIONING</span><span>COACHING</span><span>CONSISTENCY</span><span>STRENGTH</span><span>CONDITIONING</span><span>COACHING</span><span>CONSISTENCY</span></div></section>
+
+<section class="programs" id="programs">
+  <div class="wrap">
+    <p class="kicker" data-i="p_k"></p><h2 data-i="p_h"></h2>
+    <div class="cards">
+      <article class="card rev"><img src="media/strength.jpg" alt="Barbell bench press under a spotter" loading="lazy"><div class="ct"><span class="no">01</span><h3 data-i="c1_h"></h3><p data-i="c1_p"></p></div></article>
+      <article class="card rev"><img src="media/conditioning.jpg" alt="Athlete performing a kettlebell swing" loading="lazy"><div class="ct"><span class="no">02</span><h3 data-i="c2_h"></h3><p data-i="c2_p"></p></div></article>
+      <article class="card rev"><img src="media/coach.jpg" alt="Lifter at the barbell on a rubber floor" loading="lazy"><div class="ct"><span class="no">03</span><h3 data-i="c3_h"></h3><p data-i="c3_p"></p></div></article>
+    </div>
+  </div>
+</section>
+
+<section class="numbers" id="numbers">
+  <div class="wrap grid4">
+    <div class="rev"><b data-n="5">0</b><span data-i="n1"></span></div>
+    <div class="rev"><b data-n="100" data-suf="+">0</b><span data-i="n2"></span></div>
+    <div class="rev"><b data-n="12">0</b><span data-i="n3"></span></div>
+    <div class="rev"><b data-n="365">0</b><span data-i="n4"></span></div>
+  </div>
+  <p class="note" data-i="n_note"></p>
+</section>
+
+<section class="join" id="join">
+  <div class="wrap">
+    <div><p class="kicker" data-i="j_k"></p><h2 data-i="j_h"></h2><p class="lead" data-i="j_p"></p></div>
+    <form id="form" class="form" novalidate>
+      <label><span data-i="f_name"></span><input name="name" autocomplete="name" required></label>
+      <label><span data-i="f_goal"></span>
+        <select name="goal"><option value="strength" data-i="g1"></option><option value="fatloss" data-i="g2"></option><option value="conditioning" data-i="g3"></option><option value="beginner" data-i="g4"></option></select></label>
+      <label><span data-i="f_time"></span>
+        <select name="time"><option value="morning" data-i="t1"></option><option value="evening" data-i="t2"></option></select></label>
+      <button class="cta" type="submit" data-i="f_send"></button>
+      <p class="fine" id="fine"></p>
+    </form>
+  </div>
+</section>
+
+<section class="visit" id="visit">
+  <div class="wrap">
+    <p class="kicker" data-i="v_k"></p>
+    <h2 data-cfg="city_t"></h2>
+    <ul>
+      <li><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M12 22s7-6.2 7-12a7 7 0 10-14 0c0 5.800 7 12 7 12z" fill="none" stroke="currentColor" stroke-width="1.6"/><circle cx="12" cy="10" r="2.5" fill="none" stroke="currentColor" stroke-width="1.6"/></svg><span data-cfg="address_t"></span></li>
+      <li><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M12 7v5l3 2" fill="none" stroke="currentColor" stroke-width="1.6"/></svg><span data-cfg="hours_t"></span></li>
+      <li id="phoneli"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M5 4h4l2 5-2.500 1.500a11 11 0 005 5L15 13l5 2v4a2 2 0 01-2 2A16 16 0 013 6a2 2 0 012-2z" fill="none" stroke="currentColor" stroke-width="1.6"/></svg><span data-cfg="phone"></span></li>
+    </ul>
+  </div>
+</section>
+</main>
+
+<footer><span><span data-cfg="name"></span> <i data-i="foot"></i></span><span class="by">Website by ITPrior Innovations</span></footer>
+<script src="config.js"></script>
+<script src="i18n.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
